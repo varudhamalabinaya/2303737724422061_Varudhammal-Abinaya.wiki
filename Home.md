@@ -36,7 +36,55 @@ WHERE ID IN (1, 2, 3, 4, 5);
 ![image](https://github.com/user-attachments/assets/90bd0fc3-99f5-4e9b-9534-81ae5bebacd7)
 13.DELETE FROM People WHERE ID IN (2, 4);
 ![image](https://github.com/user-attachments/assets/88ab467b-6ff1-4be6-9a59-9dccecd6c6b3)
-14.
+14.ALTER TABLE People DROP COLUMN Email;
+![image](https://github.com/user-attachments/assets/4c110b5f-e162-42cb-8dd9-37f118f3ef63)
+15.INSERT INTO People (ID, FullName, Age, Occupation) VALUES (2, 'Jack', 34, 'Designer'),(6, 'Grace', 22, 'Student'),(7, 'Frank', 30, 'Teacher');
+![image](https://github.com/user-attachments/assets/eb3255db-1c0e-4bc9-9ba5-76a2f9625f1e)
+16. SELECT * FROM People ORDER BY ID;
+![image](https://github.com/user-attachments/assets/c71a822e-15a5-45c4-a7eb-4c497facb44a)
+17.SELECT * FROM People ORDER BY ID DESC;
+![image](https://github.com/user-attachments/assets/8e872edf-25a2-41f0-a10a-2088546b8f60)
+18.UPDATE People SET Age = 27 WHERE FullName = 'Elisa';
+![image](https://github.com/user-attachments/assets/e1a7f8ac-913e-4433-83da-95cb1a8166ad)
+19.SELECT Age, COUNT(*) AS Count FROM People GROUP BY Age;
+![image](https://github.com/user-attachments/assets/9a02d971-b69d-4723-85d8-a6e94822100b)
+20.SELECT Occupation, COUNT(*) AS Count FROM People GROUP BY Occupation;
+![image](https://github.com/user-attachments/assets/c5fb8823-b9ba-4d99-9f47-88eb49132094)
+21.SELECT Occupation, COUNT(*) AS Count FROM People GROUP BY Occupation HAVING COUNT(*) > 1;
+![image](https://github.com/user-attachments/assets/8ddb2d54-69e1-4526-8a30-05972baed04e)
+22.SELECT * FROM People ORDER BY Age ASC;
+![image](https://github.com/user-attachments/assets/bd4b2c2b-66d0-4f18-8859-b18a4154c9d4)
+23.SELECT * FROM People ORDER BY Occupation, Age;
+![image](https://github.com/user-attachments/assets/bd4b2c2b-66d0-4f18-8859-b18a4154c9d4)
+24.ALTER TABLE People ADD  Age Check CHECK (Age >= 18);
+![image](https://github.com/user-attachments/assets/00385c5c-b302-4c86-a2e0-70e7e06b93f7)
+25.SHOW COLUMNS FROM People;
+![image](https://github.com/user-attachments/assets/0acf0e71-2690-43e3-b9a3-a3fc83559bea)
+26.ALTER TABLE People DROP COLUMN AgeCheck;
+![image](https://github.com/user-attachments/assets/9b632f53-45fa-437d-b397-a612097c0c99)
+27.INSERT INTO People (ID, FullName, Age, Occupation) VALUES  (3, 'Aile', 29, 'Scientist'),(4, 'Bob', 32, 'Writer'),(8, 'Catherine', 27, 'Manager'),(9, 'David', 40, 'Consultant'),(10, 'abi', 25, 'Designer');
+![image](https://github.com/user-attachments/assets/f284ccd8-acb3-41b6-be4c-2dd50aa7b028)
+28.SELECT * FROM People WHERE Occupation = 'Designer';
+![image](https://github.com/user-attachments/assets/15a4e95a-6a79-4d06-b484-f606c6eaf6a0)
+29.DELETE FROM People WHERE Occupation = 'Designer';
+![image](https://github.com/user-attachments/assets/aaaf73e7-4a6d-419b-a95c-10b5e1e51796)
+30.DELETE FROM People WHERE ID IN (7, 9);
+![image](https://github.com/user-attachments/assets/caa21039-fb35-4670-933b-2a34f7384be9)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
