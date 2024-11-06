@@ -70,6 +70,45 @@ WHERE ID IN (1, 2, 3, 4, 5);
 ![image](https://github.com/user-attachments/assets/aaaf73e7-4a6d-419b-a95c-10b5e1e51796)
 30.DELETE FROM People WHERE ID IN (7, 9);
 ![image](https://github.com/user-attachments/assets/caa21039-fb35-4670-933b-2a34f7384be9)
+31.SELECT Occupation, AVG(Age) AS AverageAge FROM People GROUP BY Occupation;
+![image](https://github.com/user-attachments/assets/1c59ae84-24a9-4442-ba7d-e376adc745c4)
+32.SELECT DISTINCT Occupation FROM People;
+![image](https://github.com/user-attachments/assets/846f2df8-4683-4ef1-86b1-72ce4dbb6fff)
+33.SELECT *  FROM People WHERE Occupation IN ('Engineer', 'Writer');
+![image](https://github.com/user-attachments/assets/af571279-66b3-4080-b731-e22c36ff4195)
+34.SELECT *  FROM People LIMIT 3;
+![image](https://github.com/user-attachments/assets/edb18c3a-bcfa-479a-8666-974f412d8c97)
+35.SELECT p.ID,p.FullName,p.Age,p.Occupation, d.Location, d.Salary FROM People p RIGHT JOIN Details d ON p.ID = d.ID;
+![image](https://github.com/user-attachments/assets/b9cf40b2-dfda-42c9-8681-9cf4c213fa16)
+36.SELECT FullName, Age FROM People WHERE Age > (SELECT AVG(Age) FROM People);
+![image](https://github.com/user-attachments/assets/fba3bc3b-b1c3-47e4-8857-1ee2c396f94a)
+37.SELECT FullName, Age, (SELECT AVG(Age) FROM People) AS AverageAge FROM People;
+![image](https://github.com/user-attachments/assets/a1ea2c21-7f88-4880-8a42-2cbf785c55b7)
+38.SELECT FullName, Age,
+    CASE 
+        WHEN Age < 25 THEN 'Young'
+        WHEN Age BETWEEN 25 AND 30 THEN 'Adult'
+        ELSE 'Senior'
+    END AS AgeCategory
+FROM People;
+![image](https://github.com/user-attachments/assets/c46cd14d-e392-4979-b625-3e3e27b9d37d)
+39.SELECT name
+FROM sqlite_master
+WHERE type = 'table';
+
+![image](https://github.com/user-attachments/assets/9ff7a289-70b0-4073-a10c-1deef9b29333)
+40.CREATE TABLE Details (
+    ID INTEGER PRIMARY KEY,
+    Location TEXT,
+    Salary INTEGER
+);
+![image](https://github.com/user-attachments/assets/35ffd002-b936-4acd-98e7-1d0a72adcb46)
+
+
+
+
+
+
 
 
 
